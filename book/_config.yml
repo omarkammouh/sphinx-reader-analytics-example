@@ -1,0 +1,43 @@
+# Settings of the sphinx-reader-analytics example book.
+# The settings of the extension itself are under sphinx: config:, marked "sphinx-reader-analytics".
+
+title: "sphinx-reader-analytics example"
+author: Omar Kammouh, built with <a href="https://teachbooks.io">TeachBooks</a> and <a href="https://jupyterbook.org/">Jupyter Book</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a>
+logo: figures/TeachBooks_logo.svg
+
+execute:
+  execute_notebooks: "off"
+
+only_build_toc_files: true
+
+sphinx:
+  extra_extensions:
+    - jupyterbook_patches                            # TeachBooks fixes for Jupyter Book (https://github.com/TeachBooks/JupyterBook-Patches)
+    - sphinx_reader_analytics                        # The extension this book shows (https://github.com/omarkammouh/sphinx-reader-analytics)
+  config:
+    language: en
+    html_favicon: "figures/TB_favicon.ico"
+    html_baseurl: "https://omarkammouh.github.io/sphinx-reader-analytics-example/main/"
+    html_static_path: ["figures"]
+    html_show_copyright: false
+    html_theme_options:
+      home_page_in_toc: true
+      logo:
+        text: sphinx-reader-analytics example
+        image_light: TeachBooks_logo.svg
+        image_dark: TeachBooks_logo_inverted.svg
+      repository_url: "https://github.com/omarkammouh/sphinx-reader-analytics-example"
+      path_to_docs: "book"
+      repository_branch: "main"
+      use_repository_button: true
+      use_issues_button: true
+      use_edit_page_button: false
+    myst_enable_extensions:
+      - colon_fence
+      - deflist
+    # --- sphinx-reader-analytics (https://github.com/omarkammouh/sphinx-reader-analytics) ---
+    # The address of the analytics Worker. While it is empty, the extension adds nothing to the pages.
+    reader_analytics_endpoint: ""
+    # Pages are only counted under this address, so local previews are not counted.
+    reader_analytics_book_urls:
+      - https://omarkammouh.github.io/sphinx-reader-analytics-example/

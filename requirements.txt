@@ -1,0 +1,7 @@
+# Packages needed to build this book. The deploy workflow installs them.
+teachbooks                     # Builds the book (depends on Jupyter Book 1)
+jupyterbook-patches==v1.15.0   # TeachBooks fixes for Jupyter Book, the version used by TeachBooks-Favourites
+
+# The extension this book shows, pinned to a commit so each deploy installs that exact version.
+# Change the commit id after each change to the extension.
+sphinx-reader-analytics @ git+https://github.com/omarkammouh/sphinx-reader-analytics@3993cb5
