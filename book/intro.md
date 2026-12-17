@@ -1,11 +1,19 @@
-# A book with reader statistics
+# See how readers use this book
 
-This book shows what the [sphinx-reader-analytics](https://github.com/omarkammouh/sphinx-reader-analytics) extension looks like in a real TeachBooks book, once it is installed and set up.
+This book has the [sphinx-reader-analytics](https://github.com/omarkammouh/sphinx-reader-analytics) extension installed and set up. Try it in three steps.
 
-Click **Analytics** at the top of this page. You see how this book is read: how many people visited it, which pages they opened, how long they read each page, and from which countries and sites they came. For this demo, the author made the dashboard public. In your own book, the dashboard needs your password unless you choose otherwise.
+**1. Click the chart icon** at the top of this page, next to the other icons.
 
-Every page you open here is counted anonymously, as the [Privacy](privacy.md) page explains.
+**2. Sign in with the demo password** `demo-reader`. The sign-in page shows it too.
+
+**3. Look at the dashboard.** It shows how many people read this book, which pages they opened, how long they read each page, and from which countries and sites they came. Your own visit is there as well.
+
+In your own book, the dashboard looks the same, but only you know the password.
 
 ## Add it to your own book
 
-Follow the steps in the [README of the extension](https://github.com/omarkammouh/sphinx-reader-analytics#set-up-about-10-minutes-once). After you install the extension, a **Set up analytics** button appears at the top of your book's preview. It opens a guide with a picture of every screen.
+1. Add the extension to your book, as the [README](https://github.com/omarkammouh/sphinx-reader-analytics#set-up-about-10-minutes-once) shows: one line in `requirements.txt` and one in `_config.yml`.
+2. Build a preview of your book. A **Set up analytics** button appears at the top of each page. Only you see it.
+3. Click it. A guide opens, with a picture of every screen. Setting up takes about 10 minutes.
+
+Readers are counted anonymously. The [Privacy](privacy.md) page explains what is counted.

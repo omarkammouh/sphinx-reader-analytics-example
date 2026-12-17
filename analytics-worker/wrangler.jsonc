@@ -13,9 +13,10 @@
       "migrations_dir": "../../sphinx-reader-analytics/migrations"
     }
   ],
-  // The demo's dashboard is open to everyone and counts only this book.
+  // The demo's sign-in page shows its password; it opens the dashboard but not
+  // the settings. The Worker counts only this book.
   "vars": {
-    "PUBLIC_DASHBOARD": "1",
+    "DEMO_PASSWORD": "demo-reader",
     "BOOK_URL": "https://omarkammouh.github.io/sphinx-reader-analytics-example/"
   },
   "triggers": { "crons": ["20 0 * * *"] },

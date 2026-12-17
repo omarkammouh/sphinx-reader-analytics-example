@@ -36,5 +36,5 @@ sphinx:
       - colon_fence
       - deflist
     # --- sphinx-reader-analytics (https://github.com/omarkammouh/sphinx-reader-analytics) ---
-    # The only setting: the address of this book's analytics Worker. Its dashboard is open to everyone.
+    # The only setting: the address of this book's analytics Worker. Its demo password is demo-reader.
     reader_analytics_endpoint: https://sphinx-reader-analytics-demo.o-kammouh.workers.dev
