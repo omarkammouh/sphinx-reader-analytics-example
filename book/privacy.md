@@ -1,6 +1,6 @@
 # Privacy
 
-This demo book does not count its readers. In a book that uses the extension, readers are counted anonymously, as described here.
+This demo book does not count its readers. The text below describes what a book that uses the extension counts.
 
 A book that uses the extension counts its readers anonymously. When you open a page, your browser sends the page address, the page title, the site you came from, and how long you actively read the page. Your country is derived from your connection, and your device type (computer, tablet or phone) from your browser.
 
