@@ -37,7 +37,7 @@ sphinx:
       - deflist
     # --- sphinx-reader-analytics (https://github.com/omarkammouh/sphinx-reader-analytics) ---
     # The address of the analytics Worker. While it is empty, the extension adds nothing to the pages.
-    reader_analytics_endpoint: ""
+    reader_analytics_endpoint: https://book-analytics-testing.o-kammouh.workers.dev
     # Pages are only counted under this address, so local previews are not counted.
     reader_analytics_book_urls:
       - https://omarkammouh.github.io/sphinx-reader-analytics-example/

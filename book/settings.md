@@ -28,7 +28,7 @@ To change them later, open the [Cloudflare dashboard](https://dash.cloudflare.co
 This book uses these lines in its [`_config.yml`](https://github.com/omarkammouh/sphinx-reader-analytics-example/blob/main/book/_config.yml):
 
 ```yaml
-    reader_analytics_endpoint: https://...workers.dev
+    reader_analytics_endpoint: https://book-analytics-testing.o-kammouh.workers.dev
     reader_analytics_book_urls:
       - https://omarkammouh.github.io/sphinx-reader-analytics-example/
 ```
