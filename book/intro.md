@@ -1,18 +1,11 @@
-# Reader statistics for your book
+# A book with reader statistics
 
-This book shows the [sphinx-reader-analytics](https://github.com/omarkammouh/sphinx-reader-analytics) extension. It tells you how readers use your online book: how many people read it, which pages they open, how long they read each page, and from which countries and sites they come.
+This book shows what the [sphinx-reader-analytics](https://github.com/omarkammouh/sphinx-reader-analytics) extension looks like in a real TeachBooks book, once it is installed and set up.
 
-In a book that has it set up, an **Analytics** button at the top of each page opens the author's dashboard. Only the author has its password, so readers who click it see a sign-in page.
+Click **Analytics** at the top of this page. You see how this book is read: how many people visited it, which pages they opened, how long they read each page, and from which countries and sites they came. For this demo, the author made the dashboard public. In your own book, the dashboard needs your password unless you choose otherwise.
 
-The statistics are anonymous. They are stored in your own free Cloudflare account, and nobody else can see them. The [Privacy](privacy.md) page explains what is counted.
+Every page you open here is counted anonymously, as the [Privacy](privacy.md) page explains.
 
-## Add it to your book
+## Add it to your own book
 
-Setting it up takes about 10 minutes, once. The [Set up](set_up.md) page shows every screen you will see.
-
-If your book already has the extension, open your book on your own computer. A **Set up analytics** button at the top of each page takes you to the setup. Your readers never see this button.
-
-```{image} figures/set-up-analytics-button.png
-:alt: The Set up analytics button at the top of a page
-:width: 420px
-```
+Follow the steps in the [README of the extension](https://github.com/omarkammouh/sphinx-reader-analytics#set-up-about-10-minutes-once). After you install the extension, a **Set up analytics** button appears at the top of your book's preview. It opens a guide with a picture of every screen.

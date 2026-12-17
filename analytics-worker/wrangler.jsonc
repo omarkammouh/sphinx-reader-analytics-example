@@ -1,0 +1,26 @@
+{
+  // The analytics Worker of this demo book. It runs the code of the
+  // sphinx-reader-analytics repository, which must sit next to this one.
+  // Deploy from this folder: npx wrangler deploy
+  "name": "sphinx-reader-analytics-demo",
+  "main": "../../sphinx-reader-analytics/src/worker/index.ts",
+  "compatibility_date": "2026-07-15",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sphinx-reader-analytics-demo",
+      "database_id": "6eff7092-9cb8-4999-a6ed-858281543e58",
+      "migrations_dir": "../../sphinx-reader-analytics/migrations"
+    }
+  ],
+  // The demo's dashboard is open to everyone and counts only this book.
+  "vars": {
+    "PUBLIC_DASHBOARD": "1",
+    "BOOK_URL": "https://omarkammouh.github.io/sphinx-reader-analytics-example/"
+  },
+  "triggers": { "crons": ["20 0 * * *"] },
+  "ratelimits": [
+    { "name": "RATE_LIMITER", "namespace_id": "1001", "simple": { "limit": 120, "period": 60 } }
+  ],
+  "observability": { "enabled": true }
+}
