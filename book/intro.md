@@ -2,7 +2,7 @@
 
 This book shows the [sphinx-reader-analytics](https://github.com/omarkammouh/sphinx-reader-analytics) extension. It tells you how readers use your online book: how many people read it, which pages they open, how long they read each page, and from which countries and sites they come.
 
-Look at the top of this page. The **Analytics** button opens the dashboard of this book. Only the author has its password, so you see a sign-in page.
+In a book that has it set up, an **Analytics** button at the top of each page opens the author's dashboard. Only the author has its password, so readers who click it see a sign-in page.
 
 The statistics are anonymous. They are stored in your own free Cloudflare account, and nobody else can see them. The [Privacy](privacy.md) page explains what is counted.
 
