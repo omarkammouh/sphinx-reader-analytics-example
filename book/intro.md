@@ -1,18 +1,18 @@
-# sphinx-reader-analytics example book
+# Reader statistics for your book
 
-This book shows what the [sphinx-reader-analytics](https://github.com/omarkammouh/sphinx-reader-analytics) extension does in a real TeachBooks book. The extension counts how readers use an online book: which pages they open, how long they actively read each page, and where they come from. The figures go to the book author's own Cloudflare account and appear on a private dashboard.
+This book shows the [sphinx-reader-analytics](https://github.com/omarkammouh/sphinx-reader-analytics) extension. It tells you how readers use your online book: how many people read it, which pages they open, how long they read each page, and from which countries and sites they come.
 
-This book counts its own readers with the extension. Every page you open here is counted anonymously, as the [Privacy](privacy.md) page explains.
+Look at the top of this page. The **Analytics** button opens the dashboard of this book. Only the author has its password, so you see a sign-in page.
 
-## What this book shows
+The statistics are anonymous. They are stored in your own free Cloudflare account, and nobody else can see them. The [Privacy](privacy.md) page explains what is counted.
 
-- [What is counted](what_is_counted.md) explains what the script on each page sends, and when.
-- [Set up](set_up.md) gives the steps to add the extension to your own book.
-- [Settings](settings.md) lists every setting of the extension.
-- [The dashboard](dashboard.md) shows what the book author sees.
-- [Privacy](privacy.md) gives a paragraph that you can copy into your own book.
-- [Limits](limits.md) explains how many readers the free Cloudflare plan can count.
+## Add it to your book
 
-## How to add the extension to your book
+Setting it up takes about 10 minutes, once. The [Set up](set_up.md) page shows every screen you will see.
 
-Click the Deploy to Cloudflare button in the [README of the extension](https://github.com/omarkammouh/sphinx-reader-analytics#set-up-about-10-minutes-once). Then add one line to your book's `requirements.txt` and three settings to its `_config.yml`. The [Set up](set_up.md) page gives every step.
+If your book already has the extension, open your book on your own computer. A **Set up analytics** button at the top of each page takes you to the setup. Your readers never see this button.
+
+```{image} figures/set-up-analytics-button.png
+:alt: The Set up analytics button at the top of a page
+:width: 420px
+```

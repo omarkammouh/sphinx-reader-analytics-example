@@ -1,40 +1,47 @@
 # Set up
 
-Setting up the extension takes about 10 minutes, once. You need a free [Cloudflare account](https://dash.cloudflare.com/sign-up) and a free GitHub or GitLab.com account.
+You need a free [Cloudflare account](https://dash.cloudflare.com/sign-up) and a free [GitHub account](https://github.com/signup). Create them first if you do not have them yet. Then follow the four steps below. The red boxes in the pictures show what to click.
 
-## 1. Create your analytics Worker
+## Step 1: Create your analytics
 
-Click the button below. It opens Cloudflare's setup page for the analytics Worker.
+Click this button. It opens Cloudflare.
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/omarkammouh/sphinx-reader-analytics)
 
-Sign in to Cloudflare and to GitHub or GitLab when asked. Fill in two values on the setup page:
+Click **New GitHub connection** and allow it. You do this only the first time. Then click **Deploy**. Leave all other fields as they are.
 
-- `BOOK_URL`: the web address of your published book, for example `https://example.org/my-book/`.
-- `DASHBOARD_PASSWORD`: a long password for your dashboard.
-
-Click **Deploy**. Cloudflare copies the repository into your own GitHub or GitLab account, creates the Worker and its database, and shows the address of your Worker. Copy that address.
-
-## 2. Add the extension to your book
-
-Add this line to your book's `requirements.txt`:
-
-```
-sphinx-reader-analytics @ git+https://github.com/omarkammouh/sphinx-reader-analytics
+```{image} figures/step1-cloudflare-deploy.png
+:alt: Cloudflare's setup page, with New GitHub connection and Deploy marked
+:width: 480px
 ```
 
-Add these lines to your book's `_config.yml`, with your own Worker address and book address:
+Wait one or two minutes until Cloudflare says it is finished. It then shows the address of your analytics, which ends in `workers.dev`. Click that address.
 
-```yaml
-sphinx:
-  extra_extensions:
-    - sphinx_reader_analytics
-  config:
-    reader_analytics_endpoint: https://book-analytics.your-name.workers.dev
-    reader_analytics_book_urls:
-      - https://example.org/my-book/
+## Step 2: Choose a password
+
+Your analytics page opens. Type a password twice and click **Finish setup**. Keep the password in your password manager.
+
+```{image} figures/step2-choose-password.png
+:alt: The setup page with the two password fields and Finish setup marked
+:width: 480px
 ```
 
-## 3. Publish your book again
+## Step 3: Copy two pieces of text into your book
 
-Readers are counted from then on. Open your dashboard at your Worker address followed by `/dashboard`.
+The next page shows two pieces of text, with your own address already filled in. Click **Copy** and paste each one into the file it names: `_config.yml` and `requirements.txt`. Then publish your book as you always do.
+
+```{image} figures/step3-copy-lines.png
+:alt: The page with the text to copy and the Copy buttons marked
+:width: 480px
+```
+
+## Step 4: Open your statistics
+
+Open your published book. Click **Analytics** at the top of any page and sign in with your password. Your first visit connects the statistics to your book, and from then on every reader is counted.
+
+```{image} figures/step4-dashboard.png
+:alt: The dashboard with visits, page views and reading time
+:width: 480px
+```
+
+Under **Settings** in the dashboard you can check that your book's address is shown. You can also change your password there.

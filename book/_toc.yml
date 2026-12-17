@@ -1,15 +1,7 @@
 format: jb-book
 root: intro.md
 
-parts:
-  - caption: Using the extension
-    chapters:
-    - file: what_is_counted.md
-    - file: set_up.md
-    - file: settings.md
-    - file: dashboard.md
-  - caption: Privacy and limits
-    chapters:
-    - file: privacy.md
-    - file: limits.md
-    - file: credits.md
+chapters:
+- file: set_up.md
+- file: privacy.md
+- file: credits.md
