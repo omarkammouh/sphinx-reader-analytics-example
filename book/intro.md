@@ -6,7 +6,7 @@ This book has the [sphinx-reader-analytics](https://github.com/omarkammouh/sphin
 
 **2. Sign in with the demo password** `demo-reader`. The sign-in page shows it too.
 
-**3. Look at the dashboard.** It shows how many people read this book, which pages they opened, how long they read each page, and from which countries and sites they came. Your own visit is there as well.
+**3. Look at the dashboard.** It shows how many people read this book, which pages they opened, how long they read each page, and from which countries and sites they came. Your own visit is there as well. The figures before 17 December 2026 are sample data, added so that the demo shows full charts; the dashboard says so too.
 
 In your own book, the dashboard looks the same, but only you know the password.
 

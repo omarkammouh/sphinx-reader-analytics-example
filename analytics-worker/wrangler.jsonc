@@ -17,6 +17,7 @@
   // the settings. The Worker counts only this book.
   "vars": {
     "DEMO_PASSWORD": "demo-reader",
+    "DASHBOARD_NOTICE": "Demo: the figures from 18 September to 16 December 2026 are sample data made up to show the dashboard. Visits from 17 December 2026 on are real.",
     "BOOK_URL": "https://omarkammouh.github.io/sphinx-reader-analytics-example/"
   },
   "triggers": { "crons": ["20 0 * * *"] },

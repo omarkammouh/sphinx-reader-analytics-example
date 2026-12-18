@@ -4,4 +4,4 @@ jupyterbook-patches==v1.15.0   # TeachBooks fixes for Jupyter Book, the version 
 
 # The extension this book shows, pinned to a commit so each deploy installs that exact version.
 # Change the commit id after each change to the extension.
-sphinx-reader-analytics @ git+https://github.com/omarkammouh/sphinx-reader-analytics@94a271c
+sphinx-reader-analytics @ git+https://github.com/omarkammouh/sphinx-reader-analytics@eb2f30a
